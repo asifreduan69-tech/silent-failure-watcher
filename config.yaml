@@ -1,0 +1,17 @@
+schedule:
+  interval_minutes: 15
+  grace_minutes: 10
+  max_data_age_minutes: 60
+
+inputs:
+  payments_source: csv              # csv | google_sheet (future: sslcommerz | bkash)
+  payments_csv_path: ./sample_data/payments.csv
+  orders_source: json_fixture       # supabase | json_fixture
+  orders_json_path: ./sample_data/orders_initial.json
+  orders_table: orders
+  logs_path: ./sample_data/app_logs.txt
+  code_repo_path: null
+
+execution:
+  dry_run: true
+  max_retries: 3

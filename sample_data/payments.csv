@@ -1,0 +1,7 @@
+payment_id,status,amount,currency,refunded,customer_name,customer_email,customer_phone,paid_at
+PAY-1001,succeeded,2200,BDT,false,Nusrat Jahan,nusrat@example.com,01700000001,2026-12-31T10:00:00Z
+PAY-1002,succeeded,1850,BDT,false,Tanvir Ahmed,tanvir@example.com,01700000002,2026-12-31T10:05:00Z
+PAY-1003,succeeded,3000,BDT,false,Rafi Islam,rafi@example.com,01700000003,2026-12-31T10:06:00Z
+PAY-1004,succeeded,1450,BDT,false,Mim Akter,mim@example.com,01700000004,2026-12-31T10:12:00Z
+PAY-1005,succeeded,950,BDT,true,Karim Hasan,karim@example.com,01700000005,2026-12-31T10:02:00Z
+PAY-1006,failed,1200,BDT,false,Failed User,fail@example.com,01700000006,2026-12-31T10:03:00Z
